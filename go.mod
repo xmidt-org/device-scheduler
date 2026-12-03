@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/device-scheduler instead.
 module github.com/xmidt-org/device-scheduler
 
 go 1.21
